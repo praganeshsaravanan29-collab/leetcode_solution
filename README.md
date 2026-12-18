@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0229-majority-element-ii) |
+| [0283-move-zeroes](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0540-single-element-in-a-sorted-array) |
 | [0682-baseball-game](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0682-baseball-game) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0151-reverse-words-in-a-string) |
 | [0234-palindrome-linked-list](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0977-squares-of-a-sorted-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/2108-find-first-palindromic-string-in-the-array) |
