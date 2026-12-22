@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0151-reverse-words-in-a-string) |
 | [0234-palindrome-linked-list](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0283-move-zeroes) |
+| [0345-reverse-vowels-of-a-string](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0345-reverse-vowels-of-a-string) |
 | [0455-assign-cookies](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0977-squares-of-a-sorted-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0151-reverse-words-in-a-string) |
 | [0301-remove-invalid-parentheses](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0301-remove-invalid-parentheses) |
+| [0345-reverse-vowels-of-a-string](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0345-reverse-vowels-of-a-string) |
 | [0409-longest-palindrome](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0424-longest-repeating-character-replacement) |
 | [0657-robot-return-to-origin](https://github.com/praganeshsaravanan29-collab/leetcode_solu/tree/master/0657-robot-return-to-origin) |
